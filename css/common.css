@@ -1,0 +1,97 @@
+.shortcut{
+    height: 80px;
+    width: 100%;
+    background-color: #333;
+}
+.shortcut .wrapper{
+    height: 70px;
+    width: 2000px;
+    margin: 0 auto;
+}
+.shortcut .wrapper ul{
+    float: right;
+}
+.shortcut .wrapper li{
+    float: left;
+    line-height: 80px;
+}
+.shortcut .wrapper a{
+    padding: 0 16px;
+    border-right:1px solid #666 ;
+    font-size:20px;
+    color: #ffffff;
+}
+.shortcut .wrapper a:hover{
+    color: #27ba9b;
+}
+.shortcut .wrapper a span{
+    display: inline-block;
+    margin-right:3px;
+    width: 11px;
+    height: 16px;
+    background-image:url(../images/phone.PNG);
+    background-size: 100% 100%;
+}
+
+
+.header{
+    margin: 10px 62px 15px 52px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+
+    background-image:url(../images/捕获.PNG);
+    background-size: 100% 100%;
+    background-position:0;
+}
+.nav li{
+    float: left;
+    font-size: 26px;
+    margin-left: 40px;
+    margin-right: 40px;
+    line-height: 70px;
+}
+.header input{
+    width: 300px;
+    height: 50px;
+    border-bottom:1px solid rgba(0,0,0,0.1) ;
+    font-size: 30px;
+    margin-left: 60px;
+}
+.nav li a:hover{
+    color: #27ba9b;
+    border-bottom: 1px solid #27ba9b;
+}
+
+
+/* 购物车 */
+.car{
+    position: relative;
+    margin-left: 60px;
+}
+.car img{
+    width: 50px;
+    height: 50px;
+    background-size: 100% 100%;
+}
+.car span{
+    position: absolute;
+    right: -13px;
+    top: -8px;
+    width: 30px;
+    height: 20px;
+    background-color: #e26237;
+    border-radius: 8px;
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+    line-height: 20px;
+}

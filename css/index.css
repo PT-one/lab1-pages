@@ -1,0 +1,288 @@
+.banner{
+    background-color: rgba(0, 0, 0,0.1);   
+}
+.div{
+    width: 2000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+.aside{
+    width: 400px;
+    background-color: rgba(0,0,0,0.6);
+}
+.banner .wrapper img{
+    width:1600px;
+    height: 100%;
+ }
+.aside li{
+    /* display: flex; */
+    height: 81px;
+    padding: 25px 15px 10px 30px;
+    position: relative;
+}
+.aside .iconfont,.aside a{
+    font-size: 25px;
+    line-height: 22px;
+    color: #fff;
+}
+.aside span{
+    font-size: 20px;
+    padding: 30px;
+}
+.aside a{
+    margin-right: 10px;
+}
+/* 箭头 */
+.banner .aside a::after{
+    position: absolute;
+    right: 25px;
+    content: '>';
+}
+/* .banner .wrapper{
+    display: flex;
+    width: 990px;
+    overflow:hidden;
+} */
+.banner ol{
+    display: flex;
+    position: absolute;
+    top: 950px;
+    left: 68%;
+}
+.banner ol li{
+    margin-right: 24px;
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255,255,255,0.4);
+    border-radius: 50%;
+}
+.banner ol .current{
+    background-color: #fff;
+    box-shadow:rgba(255,255,255,0.4) 0 0 0 10px;
+}
+
+.goods{
+    width: 2000px;
+    margin: 0 auto;
+}
+.goods .title{
+  height: 102px;
+}
+.goods .title, .brand .title, .fresh .title{
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.title h3{
+    font-size: 47px;
+    margin-right: 35px;
+}
+.goods .title p,.title a{
+    color:rgba(0,0,0,0.4);
+}
+.title p{
+    position: relative;
+    bottom: -8px;
+}
+.title .all{
+    position: absolute;
+    right: 0;
+}
+.goods .title .iconfont{
+  margin-left: 10px;
+}
+.bd{
+    display: flex;
+    justify-content: space-between;
+        padding: 0 0 40px 0;
+}
+.bd img{
+    height: 490px;
+}
+.bd p{
+    background-color:rgba(49, 219, 102, 0.2);
+    color: red;
+    font-size: 30px;
+}
+.bd .price{
+    text-align: center;
+}
+.goods .price a{
+    display: block;
+    font-size: 30px;
+    padding: 17px 0 4px;
+}
+
+.brand{
+    background-color: rgba(0, 0, 0,0.1);
+}
+.brand-div{
+    width: 2000px;
+    margin: 0 auto;
+    height: 650px;
+}
+.brand .title{
+    height: 122px;
+}
+.brand ul{
+    display: flex;
+    justify-content: space-between;
+}
+.brand li{
+    width: 450px;
+}
+.brand img{
+    width: 390px;
+    height: 468px;
+}
+.brand .title p{
+    color:rgba(0,0,0,0.4);
+}
+
+.fresh .title{
+    width: 2000px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.title{
+margin-top: 30px;
+}
+.fresh .title ul{
+    display: flex;
+    padding-right: 200px;
+}
+.fresh .title li{
+    padding: 10px;
+}
+.fresh .title  li a{
+    color: black;
+    font-size: 17px;
+    padding: 10px;
+}
+.content li{
+    width: 400px;
+    height: 200px;
+    display:inline-block;
+    }
+.content{
+        width: 2000px;
+        height: 800px;
+        margin: 0 auto;
+    }
+.content .left{
+    float: left;
+}
+.right li{
+    margin: 0 0 14px 14px;
+    padding: 20px;
+}
+.fresh
+.title li a:hover{
+    background-color: aquamarine;
+}
+.left img{
+     height: 800px;;
+}
+.fresh .right img{
+    width: 100%;
+    height: 280px;
+}
+.fresh .right span{
+    color: red;
+    font-size: 25px;
+}
+.fresh .right i{
+    font-size: 18px;
+}
+.fresh .title{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+.topic ul{
+    display: flex;
+    justify-content: space-between;
+}
+.topic{
+    margin: 0 auto;
+    width: 2000px;
+}
+.topic img{
+    width: 640px;
+}
+.topic li span{
+    line-height: 100px;
+}
+.topic i{
+    font-size: 27px;
+    color: rgba(0,0,0,0.4);
+    padding: 10px;
+}
+.topic .title{
+    margin-top: 30px;
+}
+
+
+.footer .service ul,.service li{
+     display: flex;
+    justify-content: center;
+}
+.service li{
+    width: 378px;
+    margin-top: 70px;
+    margin-bottom: 60px;
+}
+.service li img{
+    width: 100px;
+}
+.service li a{
+    font-size: 50px;
+    padding: 20px;
+    
+}
+.service h5{
+    font-weight: 400;
+}
+.footer{
+    
+    background-color: rgb(243, 244, 244);
+}
+
+.footer .help{
+    display: flex;
+    justify-content: center;
+} 
+.footerdiv{
+    width: 2000px;
+    margin: 0 auto;
+}
+.help dt{
+    font-size: 20px;
+    padding: 30px;
+    font-weight: 500;
+}  
+.help dd{
+    padding: 10px 0 0 30px;
+}
+.help dd a{
+    color: rgba(0,0,0,0.4);
+}
+.help .right ul{
+    display: flex;
+    margin-left: 50px;
+}
+.copyright{
+    text-align: center;
+    padding: 50px;
+}
+.copyright p,.copyright a{
+    color: rgba(0,0,0,0.4);
+}
+hr{
+    border: 1px solid rgba(0,0,0,0.05);
+}
+h3{
+    font-weight: 400;
+}
